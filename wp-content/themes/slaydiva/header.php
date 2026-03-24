@@ -32,7 +32,7 @@ function toggleMusic() {
         <a href="<?php echo home_url(); ?>">Slaydiva</a>
     </div>
     <nav>
-        <?php wp_nav_menu(array('theme_location'=> 'main-menu'));?>
+        <?php wp_nav_menu(array('theme_location'=> 'primary'));?>
     </nav>
 </header>
 
