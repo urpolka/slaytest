@@ -34,10 +34,10 @@ function toggleMusic() {
 
 <?php
 wp_nav_menu( array(
-    'theme_location' => 'primary',
+    'theme_location' => 'main-menu',
     'container'      => 'nav',
     'menu_class'     => 'main-menu',
     'fallback_cb'    => false,
 ) );
 ?>
-
+</header>

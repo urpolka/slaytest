@@ -236,53 +236,32 @@ footer img {
     margin: 20px auto;
     display: block;
 }
-/* Основное меню — горизонтальное */
-.main-menu {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;          /* располагаем пункты в строку */
-    flex-direction: row;
-    gap: 20px;              /* отступы между пунктами */
+nav ul li {
+    position: relative;
 }
 
-/* Каждый пункт меню */
-.main-menu li {
-    position: relative;     /* нужно для позиционирования подменю */
-}
-
-/* Подменю (вложенный список) */
-.main-menu .sub-menu {
-    display: none;          /* скрыто по умолчанию */
+nav ul li ul {
+    display: none;
     position: absolute;
-    top: 100%;              /* появляется прямо под родительским пунктом */
+    top: 100%;
     left: 0;
-    background: #fff;
-    list-style: none;
-    padding: 10px 0;
-    margin: 0;
-    min-width: 200px;
-    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
-    z-index: 1000;
+    background-color: black;
+    min-width: 150px;
+    z-index: 999;
+    padding: 0;
 }
 
-/* Показываем подменю при наведении на родительский пункт */
-.main-menu li:hover > .sub-menu {
+nav ul li:hover ul {
     display: block;
 }
 
-/* Стили для ссылок (по желанию) */
-.main-menu a {
-    text-decoration: none;
-    color: #333;
+nav ul li ul li a {
     display: block;
-    padding: 8px 12px;
+    padding: 10px 20px;
+    color: gold;
 }
 
-.main-menu .sub-menu a {
-    padding: 8px 16px;
-}
-
-.main-menu .sub-menu li:hover {
-    background: #f5f5f5;
+nav ul li ul li a:hover {
+    background-color: gold;
+    color: black;
 }
